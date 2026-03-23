@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>BLUEGATES CUBE Inc.</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<header class="main-header">
+    <div class="header-container">
+        <img src="logo.png" alt="Logo" class="header-logo">
+
+        <h1 class="header-text">
+            <span class="header-blue">BLUE</span><span class="header-black">GATES</span>
+            <span class="header-blue">CUBE Inc.</span>
+        </h1>
+    </div>
+</header>
+
+<div class="card">
+
+    <h2 class="logo-text">
+        <span class="blue-text">Maria</span>
+        <span class="black-text">Balagtas</span>
+    </h2>
+
+    <img src="Maria.png" alt="Profile" class="profile-pic">
+
+    <div class="info-row">
+        <img src="phone.png" class="icon" alt="Phone">
+        <span id="phone"></span>
+    </div>
+
+    <div class="info-row">
+        <img src="telephone.png" class="icon" alt="Telephone">
+        <span id="telnum"></span>
+    </div>
+
+    <div class="button-container">
+        <a id="website" class="button-link" target="_blank"></a>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-group">
+        <span class="footer-title">Department</span>
+        <a href="https://www.facebook.com/bluegatessales#" target="_blank">Accounting</a>
+        <a href="https://www.facebook.com/bgctechsupport" target="_blank">Tech Support</a>
+    </div>
+
+    <div class="footer-group">
+        <span class="footer-title">Social</span>
+        <a href="https://www.facebook.com/share/1Ayo5CVjFk/" target="_blank">Facebook Page</a>
+    </div>
+</footer>
+
+<script>
+let phone = "09285515742";
+let telnum = "02-88928963";
+let website = "https://bluegatescube.com/";
+
+document.getElementById("phone").innerHTML =
+    `<a href="tel:${phone}">${phone}</a>`;
+
+document.getElementById("telnum").innerHTML =
+    `<a href="tel:${telnum}">${telnum}</a>`;
+
+let link = document.getElementById("website");
+link.textContent = "Visit Website";
+link.href = website;
+</script>
+
+</body>
+</html>
